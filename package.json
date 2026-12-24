@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1143.0",
-    "@axiomhq/js": "^1.4.0",
+    "@axiomhq/js": "^2.0.0",
     "@axiomhq/logging": "^0.4.1",
     "@axiomhq/nextjs": "^0.4.1",
     "@neondatabase/serverless": "^0.10.4",
